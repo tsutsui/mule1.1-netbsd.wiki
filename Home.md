@@ -34,8 +34,8 @@ A dumb attempt to build ancient mule-1.1 on the latest NetBSD (and Linux), inclu
 % sudo apt install make gcc libx11-dev xfonts-base ncurses-dev libwnn-dev libcanna1g-dev git 
 % git clone https://github.com/tsutsui/mule1.1-netbsd mule-1.1
 % cd mule-1.1
-% cp src/config.h-netbsd src/config.h
-% cp src/mconfig.h-netbsd src/mconfig.h
+% cp src/config.h-linux src/config.h
+% cp src/mconfig.h-linux src/mconfig.h
 % vi src/mconfig.h
  [ edit to enable/disable EGG (wnn) and CANNA (and CANNA3_7) etc. ]
 % make
@@ -60,10 +60,10 @@ There is no package (even in AUR) for wnn or canna, so you need build them manua
  [ manually install libwnn or libcanna ]
 % git clone https://github.com/tsutsui/mule1.1-netbsd mule-1.1
 % cd mule-1.1
-% cp src/config.h-netbsd src/config.h
-% cp src/mconfig.h-netbsd src/mconfig.h
+% cp src/config.h-linux src/config.h
+% cp src/mconfig.h-linux src/mconfig.h
 % vi src/mconfig.h
- [ edit to enable/disable EGG (wnn) and CANNA (and CANNA3_7) etc. ]
+ [ edit to enable/disable EGG (wnn) and CANNA (and CANNA3_7), adjust libwnn and libcanna paths etc. ]
 % make
 % sudo make install
 ```
