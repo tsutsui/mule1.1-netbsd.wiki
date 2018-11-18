@@ -69,4 +69,4 @@ There is no package (even in AUR) for wnn or canna, so you need build them manua
 ```
 ## Note
 
-There is a report that [SKK](http://openlab.ring.gr.jp/skk/index.html) 7.18 also works with mule 1.1.
+There is a report that [SKK](http://openlab.ring.gr.jp/skk/index.html) [7.18](http://openlab.ring.gr.jp/skk/maintrunk/museum/) also works with mule 1.1.
