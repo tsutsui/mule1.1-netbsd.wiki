@@ -56,7 +56,7 @@ There is no package (even in AUR) for wnn or canna, so you need build them manua
 
 ```
 % sudo pacman -Syu
-% sudo pacman -S git base-devel libx11
+% sudo pacman -S git base-devel libx11 xorg-fonts-misc
  [ manually install libwnn or libcanna ]
 % git clone https://github.com/tsutsui/mule1.1-netbsd mule-1.1
 % cd mule-1.1
